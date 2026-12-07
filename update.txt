@@ -1,25 +1,9 @@
 ArenaLab update v1
-version: 1.7.0
-note: Arena packs have versions: give your pack a version number and write what's new in it. ArenaLab remembers the last pack you exported with that name (or choose the previous one), so people who have an earlier version get an update instead of a clash.
-note: Opening an arena pack tells you whether its .cak is newer or older than the one you have, shows what's new, and asks before replacing it. The one you had is moved out of mods to ArenaLab\Replaced mods in the game folder; nothing is deleted.
-note: Arena packs can say which files their .cak has (choose the folder you baked it from): whoever installs it is warned when it clashes with another mod or with their BakeMe.
-note: Export arena pack starts from the arena you have selected in ArenaData, whatever folder is open. You no longer have to open its folder: ArenaLab finds its ArenaDef in the folders you have used and, if it isn't on this PC, the pack recognises the arena by the ArenaDef number ArenaData has (versions from before this one skip that arena). Each arena shows where it comes from.
-note: Export arena pack: each arena has an "Arena profile" box. Untick it to send only the rest (its crowd, its booth, its .cak...) to people who already have the arena.
-note: Installing a pack: untick "Install the arena" on an arena if you only want the rest of the pack. With no arenas or props to install you don't need Tribute: ArenaLab puts the .cak in mods and adds the crowd. With Tribute it needs version 0.3.7 or later of the ArenaLab plugin.
-note: Fixed: exporting a pack (or Add with Tribute) dropped the video changes you hadn't sent to Tribute yet, and the pack went out with the old ones.
-note: Export arena pack: the game's own arenas can be exported too, to share what you set up for them (their booth, for example). They go without their profile unless you tick it, because everyone has them, and they're found by their ID and ArenaDef.
-note: Fonts: "Make a .slug from a typeface…" can put logos in the font. The WWE logo the game writes in title names comes from your own game fonts, and you can add others from an .svg and choose their size. They take the gradient and the shadow of the text. In the nameplate, locator and matchup editors, "Logo" next to the sample text shows how they look.
-note: Fonts: fixed characters that came out blank in the .slug fonts made with ArenaLab, such as “ ” – — … € ™. Make the font again to get them.
-note: ArenaData: the two WrestleMania 42 arenas that came with a game patch were listed as your own. They now count as the game's.
-note: New window frame: ArenaLab has its own title bar, like the other Lab apps. Drag the header to move the window, and double-click it to maximize.
-note: The window's files no longer get turned away when many are requested at once, which could leave the window incomplete or slow to open.
-note: Fonts: brush and worn typefaces (with many tiny specks per letter) can now be made into a .slug. Their outline comes out smooth, and ArenaLab tells you when a font is heavier than usual. Letters that a typeface declares but leaves empty are now listed as missing.
-note: Fixed: double-clicking an .arenalab while ArenaLab was open opened a second ArenaLab in the creators and public builds, and in every build when a dialog had been open for a while. It now goes to the ArenaLab you have open.
-note: File dialogs name their file types in English.
-note: Ready for TheLab: this version can also run inside TheLab's window, in its Arenas folder, using the same ArenaLab and settings you already have.
-note: Settings: the "please do not redistribute" notice only shows in the creators build (it showed in the public one too), and the note about what this build writes now says that Tribute writes it, through the ArenaLab plugin.
-note: Show Asset Editor: you no longer need the game's animation files extracted to change when the text comes in and goes out. ArenaLab brings its own copy, so it also works when a graphics pack has changed that file in your folders (the marker used to jump back with "is not the game animation file").
-creators: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.0/ArenaLab_creators.exe  6796fc83d90e33e401cd939ad3cdea03ba9f273d142820b5a0d0692fccb258b3
-public: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.0/ArenaLab_public.exe  c3d589c439c94b7f9204a72ce45ee364db81f7af4d0ef4c0e9bb7a4f202b277c
-free: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.0/ArenaLab_public.exe  c3d589c439c94b7f9204a72ce45ee364db81f7af4d0ef4c0e9bb7a4f202b277c
-signature: aI5O0gYWDnw5br9u4MPWeLA1w0XIQ4VXlhp7NIgwFs2j6qUDVy2AA2OyD9+Xxl71Wp+3wciw1PmuGpLjRomSbiH/lWoUx0Z6easQ0Owi1tteqV4S2ZbsZQGiu79vUnGdBxQ0MYRA3KiZA2uqqMtdqqi3IIIP5xAJwEQ6cYS1NB/p4W+9l2d6MCklEF/3rWtsNx23bN6HbarNUlv1If+HR3tCPj3pSZTr1ptkC7WwOVYum7S3tcITeZfwF8FNBXDF7wwlBfXd3Uwb/W4uKj/0tpS1uWwhlzfBefWGx8Q3yP9OEgfE8pClsuFp8D/HYWx9M0iGxOjamgmYX/zYPzW6Tw==
+version: 1.7.1
+note: Backups no longer end up inside your .cak. Before writing over a file, ArenaLab keeps its copy in the Backups folder next to ArenaLab.exe (Backups\<the folder you work in>\...), no longer next to the file: everything inside a folder you bake travels in the .cak, and the old copies did too.
+note: If earlier versions left backup copies inside the folders you open, ArenaLab tells you how many there are and offers to move them to Backups. Nothing is deleted. Bake those folders again afterwards to take the copies out of your .cak.
+note: Inside TheLab, a TheLab key that includes porting opens Port too: no separate ArenaLab.key needed. TheLab uses the creators' edition for whoever has one.
+creators: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_creators.exe  2b6718970303ebe45decaf5c5ab60cc2d33cb024dd335cd5bf060e095fefea62
+public: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_public.exe  b79719a68160e667470a46191a763f09f8f9769392cb2ef926123b0626747ca5
+free: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_public.exe  b79719a68160e667470a46191a763f09f8f9769392cb2ef926123b0626747ca5
+signature: I/0AONM0qlIe1CJI99b5LU8Ba0FuMZa9CQ+Har2DPt1V3Z20ibJZ4njP59u01bdD/BFnwVDa522MlvAMVIIcPry1Yxr6zau3yQ47eRbyMkG05jV0oXp3q5nFFCM4XbIK4574VyFn5OEc7EUf5k0DndICgRD4tWMhFnfycpKIqAZE216zIC9M8dcZLtF+ddijNjVb6eLwtP5fEiLp30eFly+eWND8sBR82zCP7fGSenVe2tVBjBT91jjvnmW7S5zfw3vQA6Oc+qG9rB7mNOrJs8YvMVnAiij8hKj67X87j6d3NaShtxo7SKgew2MKHoNHQ4QX0BtFF4ypCYwDXAMZEQ==
