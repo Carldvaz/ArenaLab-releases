@@ -1,9 +1,9 @@
 ArenaLab update v1
-version: 1.7.1
-note: Backups no longer end up inside your .cak. Before writing over a file, ArenaLab keeps its copy in the Backups folder next to ArenaLab.exe (Backups\<the folder you work in>\...), no longer next to the file: everything inside a folder you bake travels in the .cak, and the old copies did too.
-note: If earlier versions left backup copies inside the folders you open, ArenaLab tells you how many there are and offers to move them to Backups. Nothing is deleted. Bake those folders again afterwards to take the copies out of your .cak.
-note: Inside TheLab, a TheLab key that includes porting opens Port too: no separate ArenaLab.key needed. TheLab uses the creators' edition for whoever has one.
-creators: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_creators.exe  2b6718970303ebe45decaf5c5ab60cc2d33cb024dd335cd5bf060e095fefea62
-public: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_public.exe  b79719a68160e667470a46191a763f09f8f9769392cb2ef926123b0626747ca5
-free: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.7.1/ArenaLab_public.exe  b79719a68160e667470a46191a763f09f8f9769392cb2ef926123b0626747ca5
-signature: I/0AONM0qlIe1CJI99b5LU8Ba0FuMZa9CQ+Har2DPt1V3Z20ibJZ4njP59u01bdD/BFnwVDa522MlvAMVIIcPry1Yxr6zau3yQ47eRbyMkG05jV0oXp3q5nFFCM4XbIK4574VyFn5OEc7EUf5k0DndICgRD4tWMhFnfycpKIqAZE216zIC9M8dcZLtF+ddijNjVb6eLwtP5fEiLp30eFly+eWND8sBR82zCP7fGSenVe2tVBjBT91jjvnmW7S5zfw3vQA6Oc+qG9rB7mNOrJs8YvMVnAiij8hKj67X87j6d3NaShtxo7SKgew2MKHoNHQ4QX0BtFF4ypCYwDXAMZEQ==
+version: 1.8.0
+note: New Logos tab (Create a Show): browse TheRedWolf’s “WWE Show Logos” gallery on Google Drive and add arena logos to your BakeMe in a couple of clicks, or add an image of your own. Bake your BakeMe and they show up at the end of Create a Show > Images.
+note: RingDefault: the four aprons now carry the right side names. Commentary table side, hard cam side, ramp side and the one facing the hard cam had been crossed (only the commentary table side was right), and the four are now listed in that order.
+note: Fonts: packs that carry the Scratch logo get a Modern → Scratch button on their logo font. It swaps the modern WWE logos (white and gold, all three sizes) for the Scratch one; NXT and the others are left alone. Undo Scratch puts them back, and it is saved when you export.
+creators: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.8.0/ArenaLab_creators.exe  bc8833991530a1be47aac3a46a1b909635203286e6032b8f5812ac68810f1583
+public: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.8.0/ArenaLab_public.exe  1c25ab23456defbf4c81437120b994d6763e73dd0e7b8fc1c35f766227f9de3e
+free: https://github.com/Carldvaz/ArenaLab-releases/releases/download/v1.8.0/ArenaLab_public.exe  1c25ab23456defbf4c81437120b994d6763e73dd0e7b8fc1c35f766227f9de3e
+signature: jxVPp/dWbm8PU/H8S9pk+xM2Z8eepcQj9wraNJoSxIVeCjZ6W11WbVUYGg0MNp+gUscIhih/R2lVLdImhy/QL/BH13+yhDoHRs7gvEcUu79hlw6fsixOd5UMGDbXFPFNEhkG7Z+VSGbZ57HqFzEcFlP0P742Tt9fvmDI7ju1Kh3GwPr+lZWfH+RpbabKFsAqvqg60g2cNj0svnIPrKkyLKmmYPvX8RpZ5afSpxvBLSqdnKFObf5w0segyiHhKeXd+j7ezhbVUP1FSS1zqnYqHIyvDfZALIpAbEYHzwZSkYX4ESsEVdhYMAnAlPW0qp6nQ3Z8xS7k5yP9RDlORUckjw==
